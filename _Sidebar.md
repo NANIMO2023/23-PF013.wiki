@@ -1,6 +1,6 @@
 <h1> 📓 Records </h1> 
     <ul>
-        <li> Daily log </li>
+        <li><a href="https://github.com/NANIMO2023/23-PF013/wiki/Daily-log"> Daily log </li>
         <li><a href="https://github.com/NANIMO2023/23-PF013/wiki/Release-Note"> Release note </a></li>
     </ul>
 
